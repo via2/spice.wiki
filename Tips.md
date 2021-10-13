@@ -10,6 +10,7 @@ https://gitlab.com/gitlab-com/gl-security/security-operations/gl-redteam/gcp_mis
 gcloud config set project PROJECT_ID
 
 ②gcloud services enable recommender.googleapis.com を有効にする
+```
 #! /bin/bash
  
 for id in `gcloud projects list --format="value(projectId.scope())"`
@@ -17,7 +18,7 @@ do
   echo "Enabling Recommender on project ID: $id"
   gcloud services enable recommender.googleapis.com --project=$id
 done
-
+```
 
 gcloud recommender insights list \
 	--insight-type=google.iam.serviceAccount.Insight \
