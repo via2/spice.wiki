@@ -4,6 +4,13 @@ https://qiita.com/hnw/items/1e8ba8b6f64214205d89
 https://qiita.com/nii_yan/items/fc571d9ed3cac76aabb8
 https://gitlab.com/gitlab-com/gl-security/security-operations/gl-redteam/gcp_misc/-/tree/master
 
+SDK使いたい場合これ
+#gcloud auth application-default login
+
+https://qiita.com/fetaro/items/f44d47191fff9f7b10e4
+
+単純にログインする場合は、gcloud auth　login
+
 シェルスクリプト
 
 ①まずProjectIDをセット
