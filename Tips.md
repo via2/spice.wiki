@@ -12,12 +12,22 @@ gcloud config set project PROJECT_ID
 ②gcloud services enable recommender.googleapis.com を有効にする
 ```
 #! /bin/bash
- 
+
 for id in `gcloud projects list --format="value(projectId.scope())"`
 do
   echo "Enabling Recommender on project ID: $id"
   gcloud services enable recommender.googleapis.com --project=$id
 done
+
+か
+PROJECTS=$(gcloud projects list --format="value(projectId.scope())")
+
+for id in $PROJECTS
+do
+  echo "Enabling Recommender on project ID: $id"
+  gcloud services enable recommender.googleapis.com --project=$id
+done
+
 ```
 
 gcloud recommender insights list \
