@@ -13,9 +13,13 @@
 #     - ansible_distribution
 #     - ansible_distribution_version
 #     - ansible_default_ipv4.address
-```
+
 
 ansible-playbook  -i hosts -l ubuntu hosts.yml -u vagrant  | tee test.txt
 
 sed -e '/^PLAY\|^TASK\|^ok\|changed/d' -e 's/\+\|*\+\|\[\|\]\|{\|\}\|\"\|\:\|\,\|=\|>//g' test.txt |uniq
+
+```
+
+
 
